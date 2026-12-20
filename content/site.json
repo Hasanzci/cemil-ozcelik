@@ -1,0 +1,181 @@
+{
+  "hero": {
+    "eyebrow_tr": "Sanatçı · Öğretmen · Sekiz yavrunun babası",
+    "eyebrow_en": "Artist · Teacher · Father of eight",
+    "quote_tr": "İnanmak istemiyorum, bilmek istiyorum.",
+    "quote_en": "I don't want to believe. I want to know.",
+    "quote_author": "Carl Sagan",
+    "image": "images/hayat/ates-basinda.jpg"
+  },
+  "manifesto": {
+    "title_tr": "Yavrularına Dönen Adam",
+    "title_en": "The Man Who Returns to His Pack",
+    "story_tr": "Cemil Özçelik Adıyaman'da doğdu, Malatya'da büyüdü. Hayatının yirmi yılını İstanbul'da geçirdi. On yedi yıl boyunca çocuklara resim öğretti; bunun beş yılında özel eğitime ihtiyaç duyan çocuklarla ve aileleriyle omuz omuza çalıştı.\n\nBir gün İstanbul'da **Misha**'yı buldu. Misha anne oldu. Onun yavruları ise Cemil'in hayatının ta kendisi oldu.\n\nSonra Cemil bir seçim yaptı. Kürsüsünü bıraktı, öğretmenlikten istifa etti ve kendini yavrularına adadı. Bazen bir çadırın altında, bazen Malatya İkizce'de mavi duvarlı küçük bir yuvada yaşadılar. Sekizi de oradaydı: **Siba, Saga, Kiba, Kira, Shira, Kusha, Chiya, Mushi.**\n\nO yuva bir gün dağıtıldı. Sevdiğini korumaya çalışan bir adam anlaşılmadı. Şikâyet edildi, yavrularından koparıldı ve on beş gün boyunca bir akıl hastanesinde tutuldu.\n\nBugün yavruları Artvin'de bir derneğin barınağında. Cemil Malatya'da. Aralarında kilometreler var ama aralarındaki bağ kopmadı. Her çizgide, her renkte, her sabah ilk düşüncede onlar var.\n\nBu site bir yas yeri değil. **Bir dönüş yolu.**",
+    "story_en": "Cemil Özçelik was born in Adıyaman and grew up in Malatya. He spent twenty years of his life in Istanbul. For seventeen years he taught art to children, five of them working side by side with children who needed special education, and with their families.\n\nOne day in Istanbul he found **Misha**. Misha became a mother, and her puppies became Cemil's whole life.\n\nThen Cemil made a choice. He left his classroom, resigned from teaching and gave himself to his pack. Sometimes they lived under a tent, sometimes in a small blue-walled home in İkizce, Malatya. All eight were there: **Siba, Saga, Kiba, Kira, Shira, Kusha, Chiya, Mushi.**\n\nOne day that home was broken apart. A man trying to protect what he loved was not understood. He was reported, taken from his dogs, and held for fifteen days in a psychiatric hospital.\n\nToday his dogs live in an association's shelter in Artvin. Cemil is in Malatya. There are many kilometres between them, but the bond has not broken. They are in every line, every colour, every first thought of the morning.\n\nThis site is not a place of mourning. **It is a road home.**",
+    "principles": [
+      {
+        "title_tr": "Sevgi bir sorumluluktur.",
+        "title_en": "Love is a responsibility.",
+        "text_tr": "Bir canı sevmek, onun için hayatını yeniden kurmayı göze almaktır. Cemil bunu bir kürsüyü bırakarak öğrendi.",
+        "text_en": "To love a living being is to be willing to rebuild your life around it. Cemil learned this by leaving his classroom behind."
+      },
+      {
+        "title_tr": "Bir hayvanı, olduğu gibi görmek.",
+        "title_en": "To see an animal as it is.",
+        "text_tr": "Köpek insana benzetilmeden sevilir. Cemil'in çizgisinde de böyledir: anatomisi, duruşu, bakışı doğadaki gibidir.",
+        "text_en": "A dog is loved without being turned into a human. Cemil's drawing follows the same rule: its anatomy, stance and gaze stay true to nature."
+      },
+      {
+        "title_tr": "İnanmak değil, bilmek.",
+        "title_en": "Not to believe, but to know.",
+        "text_tr": "Hayal kurmak ve sorgulamak birbirinin düşmanı değildir. Sanat merakla, bilim hayalle beslenir.",
+        "text_en": "Dreaming and questioning are not enemies. Art is fed by curiosity, and science by imagination."
+      },
+      {
+        "title_tr": "Acı, sanatta yer bulur.",
+        "title_en": "Pain finds its place in art.",
+        "text_tr": "Söylenemeyen kırgınlık kâğıda geçer. Fırtınalı gökyüzünün altında dimdik duran her at biraz da onun kendisidir.",
+        "text_en": "The hurt that cannot be spoken moves onto paper. Every horse standing tall beneath a stormy sky is, in part, himself."
+      },
+      {
+        "title_tr": "Bağış değil, eser.",
+        "title_en": "Not donations, but art.",
+        "text_tr": "Cemil yardım istemiyor, emeğini sunuyor. Bir eser almak bu yolculuğa ortak olmaktır: bir kap mama, bir otobüs bileti, bir kavuşma.",
+        "text_en": "Cemil does not ask for help; he offers his work. Taking home a piece is joining this journey: a bowl of food, a bus ticket, a reunion."
+      },
+      {
+        "title_tr": "Her yol eve çıkar.",
+        "title_en": "Every road leads home.",
+        "text_tr": "Hedef tek: sekizine yeniden kavuşmak ve birlikte, huzurla yaşamak.",
+        "text_en": "There is only one goal: to be with all eight again, and to live together in peace."
+      }
+    ],
+    "signature_tr": "— Cemil Özçelik için",
+    "signature_en": "— For Cemil Özçelik",
+    "soon_tag_tr": "Yakında",
+    "soon_tag_en": "Coming soon",
+    "soon_title_tr": "Akıl Hastanesindeki On Beş Gün",
+    "soon_title_en": "Fifteen Days in a Psychiatric Hospital",
+    "soon_text_tr": "O on beş günün hikâyesi, Cemil'in kendi kelimeleri ve çizimleriyle, bu sitede ayrı bir köşede anlatılacak. Bu köşe çok yakında burada olacak.",
+    "soon_text_en": "The story of those fifteen days, in Cemil's own words and drawings, will be told in a separate corner of this site. That corner is coming very soon."
+  },
+  "pack": {
+    "intro_tr": "Hepsi Misha'nın yavruları. Hepsi Chowsky. Hepsi dört ile altı yaş arasında. Ve hepsi, bir adamın bütün dünyası.",
+    "intro_en": "All of them are Misha's puppies. All are Chowsky. All are between four and six years old. And all of them are one man's entire world.",
+    "misha_tr": "Hikâye İstanbul'da, Misha'yla başladı. Cemil onu buldu, o da yavrularını Cemil'e emanet etti. Merdiven basamaklarında yan yana dizilen o küçük tüy yumaklarının hepsi bugün kocaman.",
+    "misha_en": "The story began in Istanbul, with Misha. Cemil found her, and she entrusted her puppies to him. The little balls of fur lined up on the stairs are all grown now.",
+    "now_tr": "Bugün sekizi de Artvin'de bir derneğin barınağında, güvende. Cemil'in tek isteği onlara yeniden kavuşmak.",
+    "now_en": "Today all eight are safe at an association's shelter in Artvin. Cemil's only wish is to be with them again.",
+    "cover": "images/yavrular/yuva-sekizi.jpg",
+    "names_image": "images/yavrular/aile-isimler.jpg",
+    "strip": [
+      "images/yavrular/yavrular-merdiven-1.jpg",
+      "images/yavrular/uluma-2.jpg",
+      "images/yavrular/koltukta-1.jpg",
+      "images/yavrular/ikizce-yuva.jpg"
+    ]
+  },
+  "works_intro": {
+    "text_tr": "Cemil'in eserleri karma medyadır: lazer baskı transferi, ecoline ve markör. Atlar fırtınalı gökyüzlerinin altında dimdik durur. Her eser elden, tek tek üretilir.",
+    "text_en": "Cemil's works are mixed media: laser print transfer, ecoline and marker. His horses stand tall beneath stormy skies. Every piece is made by hand, one at a time.",
+    "support_tr": "Cemil bağış kabul etmiyor. Ona destek olmanın yolu bir eserini edinmek. Eserler sitede satılmıyor: ilgilendiğiniz eser için Instagram'dan Cemil'e doğrudan mesaj atabilirsiniz. Her eser, yavrularına giden yolu kısaltıyor.",
+    "support_en": "Cemil does not accept donations. The way to support him is to take home one of his works. Works are not sold on this site: send Cemil a direct message on Instagram about the piece you like. Every work shortens the road back to his dogs."
+  },
+  "timeline": [
+    {
+      "title_tr": "Adıyaman",
+      "title_en": "Adıyaman",
+      "text_tr": "Doğdu.",
+      "text_en": "Born."
+    },
+    {
+      "title_tr": "Malatya",
+      "title_en": "Malatya",
+      "text_tr": "Büyüdü; çizgiyle, renkle ve sorularla.",
+      "text_en": "Grew up with lines, colours and questions."
+    },
+    {
+      "title_tr": "İstanbul · 20 yıl",
+      "title_en": "Istanbul · 20 years",
+      "text_tr": "17 yıl resim öğretmenliği; 5 yıl özel eğitime ihtiyaç duyan çocuklar ve aileleriyle. Kişisel ve karma sergiler, ödüller.",
+      "text_en": "17 years as an art teacher, five of them with children in special education and their families. Solo and group exhibitions, awards."
+    },
+    {
+      "title_tr": "Misha",
+      "title_en": "Misha",
+      "text_tr": "İstanbul'da Misha'yı buldu. Sekiz yavru dünyaya geldi.",
+      "text_en": "Found Misha in Istanbul. Eight puppies were born."
+    },
+    {
+      "title_tr": "Seçim",
+      "title_en": "The choice",
+      "text_tr": "Öğretmenlikten istifa etti, kendini yavrularına adadı.",
+      "text_en": "Resigned from teaching and devoted himself to his dogs."
+    },
+    {
+      "title_tr": "Çadır ve yuva",
+      "title_en": "Tent and home",
+      "text_tr": "Önce Adıyaman'da bir çadır, sonra Malatya İkizce'de mavi duvarlı bir yuva.",
+      "text_en": "First a tent in Adıyaman, then a blue-walled home in İkizce, Malatya."
+    },
+    {
+      "title_tr": "Ayrılık",
+      "title_en": "Separation",
+      "text_tr": "Yuva dağıtıldı. Cemil on beş gün bir akıl hastanesinde tutuldu. Yavrular Artvin'de bir barınağa gitti.",
+      "text_en": "The home was broken apart. Cemil was held for fifteen days in a psychiatric hospital. The dogs went to a shelter in Artvin."
+    },
+    {
+      "title_tr": "Bugün",
+      "title_en": "Today",
+      "text_tr": "Malatya'da, kâğıdın başında. Hedef: kavuşmak.",
+      "text_en": "In Malatya, at his drawing table. The goal: to be together again."
+    }
+  ],
+  "projects": [
+    {
+      "title_tr": "Nasreddin Hoca ile Bilim ve Sanat",
+      "title_en": "Science and Art with Nasreddin Hodja",
+      "text_tr": "8–11 yaş için 100 kitaplık çocuk serisi. Hoca, eşeği ve dört çocuk: Ali, Ayşe, Zeynep, Kerem. Kapsayıcı karakterler, suluboya hissinde illüstrasyonlar. Mahlas: Dara Yel.",
+      "text_en": "A 100-book children's series for ages 8–11. The Hodja, his donkey and four children: Ali, Ayşe, Zeynep, Kerem. Inclusive characters, soft watercolour illustrations. Pen name: Dara Yel."
+    },
+    {
+      "title_tr": "Siba'nın Maceraları",
+      "title_en": "The Adventures of Siba",
+      "text_tr": "Hayvan hakları üzerine çocuk kitabı serisi. Köpekler insanlaştırılmadan, doğal anatomileriyle çizilir.",
+      "text_en": "A children's book series on animal rights. The dogs are drawn with their natural anatomy, never humanised."
+    },
+    {
+      "title_tr": "Duyusal-İfadeci Pedagoji",
+      "title_en": "Sensory-Expressive Pedagogy",
+      "text_tr": "Okul öncesi ve ilkokul için geliştirdiği eğitim modeli; doğa/orman etkinlikleri ve Göbekli Tepe'den doğan kültürel miras müfredatı.",
+      "text_en": "His teaching model for preschool and primary school, with nature/forest activities and a cultural heritage curriculum born from Göbekli Tepe."
+    },
+    {
+      "title_tr": "Symphonic Curriculum",
+      "title_en": "Symphonic Curriculum",
+      "text_tr": "Müziği ve pek çok disiplini bir araya getiren eğitim modeli.",
+      "text_en": "An educational model that brings music together with many other disciplines."
+    },
+    {
+      "title_tr": "Sokak hayvanları için",
+      "title_en": "For street animals",
+      "text_tr": "Malatya merkezli hayvan hakları aktivizmi.",
+      "text_en": "Animal rights activism based in Malatya."
+    },
+    {
+      "title_tr": "Sergiler",
+      "title_en": "Exhibitions",
+      "text_tr": "Çok sayıda kişisel ve karma sergi, ödüller. Contemporary 2023 programına davetli bağımsız sanatçı.",
+      "text_en": "Numerous solo and group exhibitions, and awards. Invited independent artist at the Contemporary 2023 programme."
+    }
+  ],
+  "contact": {
+    "text_tr": "Bir eser hakkında bilgi almak için Instagram'dan mesaj atın. Sergi, atölye ya da başka konular için WhatsApp'tan da ulaşabilirsiniz.",
+    "text_en": "To ask about a work, send a message on Instagram. For exhibitions, workshops or anything else, you can also reach Cemil on WhatsApp.",
+    "whatsapp": "905517071905",
+    "email": "",
+    "instagram": "cemilozcelikart",
+    "location_tr": "Malatya, Türkiye",
+    "location_en": "Malatya, Türkiye"
+  }
+}

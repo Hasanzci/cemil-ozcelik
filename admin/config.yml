@@ -1,0 +1,212 @@
+# Cemil Özçelik · Yönetim Paneli (Sveltia CMS)
+# Giriş: cemilozcelik.com/admin → "Sign In with Token" → GitHub token yapıştır.
+backend:
+  name: github
+  repo: Hasanzci/cemilozcelik   # GitHub'da depo adı farklıysa burayı değiştir
+  branch: main
+  commit_messages:
+    update: "Güncellendi: {{collection}}"
+    uploadMedia: "Fotoğraf yüklendi: {{path}}"
+
+site_url: https://cemilozcelik.com
+display_url: https://cemilozcelik.com
+media_folder: images/uploads
+public_folder: images/uploads
+
+# Telefondan çekilen büyük fotoğraflar yüklenirken otomatik küçültülür (WebP, en fazla 2000 px)
+media_libraries:
+  default:
+    config:
+      max_file_size: 30000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 2000
+          height: 2000
+
+collections:
+  # ---------------- ESERLER ----------------
+  - name: eserler
+    label: "🎨 Eserler (Tablolar)"
+    description: "Satılık / satılmış eserleri buradan ekle, düzenle, sırala."
+    files:
+      - name: works
+        label: "Tüm Eserler"
+        file: content/works.json
+        fields:
+          - name: items
+            label: "Eserler"
+            label_singular: "Eser"
+            widget: list
+            summary: "{{fields.title_tr}} · {{fields.status}}"
+            add_to_top: true
+            fields:
+              - { name: image, label: "Eserin fotoğrafı", widget: image }
+              - { name: title_tr, label: "Eser adı (Türkçe)", widget: string }
+              - { name: title_en, label: "Eser adı (İngilizce)", widget: string, required: false }
+              - { name: technique_tr, label: "Teknik (Türkçe)", widget: string, default: "Karma medya (lazer baskı transferi, ecoline, markör)" }
+              - { name: technique_en, label: "Teknik (İngilizce)", widget: string, required: false, default: "Mixed media (laser print transfer, ecoline, marker)" }
+              - { name: size, label: "Boyut (örn. 35 × 50 cm)", widget: string, required: false }
+              - { name: year, label: "Yıl", widget: string, required: false }
+              - name: status
+                label: "Durum"
+                widget: select
+                default: satilik
+                options:
+                  - { label: "Satılık", value: satilik }
+                  - { label: "Satıldı", value: satildi }
+                  - { label: "Sergide", value: sergide }
+              - { name: note_tr, label: "Kısa not (Türkçe)", widget: text, required: false }
+              - { name: note_en, label: "Kısa not (İngilizce)", widget: text, required: false }
+
+  # ---------------- GALERİ ----------------
+  - name: galeri
+    label: "📷 Fotoğraf Galerisi"
+    description: "Hayattan, yavrulardan, sergilerden fotoğraflar."
+    files:
+      - name: gallery
+        label: "Galeri"
+        file: content/gallery.json
+        fields:
+          - name: items
+            label: "Fotoğraflar"
+            label_singular: "Fotoğraf"
+            widget: list
+            add_to_top: true
+            summary: "{{fields.category}} · {{fields.caption_tr}}"
+            fields:
+              - { name: image, label: "Fotoğraf", widget: image }
+              - name: category
+                label: "Kategori"
+                widget: select
+                default: yavrular
+                options:
+                  - { label: "Yavrular", value: yavrular }
+                  - { label: "Hayat", value: hayat }
+                  - { label: "Sergi", value: sergi }
+                  - { label: "Atölye", value: atolye }
+              - { name: caption_tr, label: "Açıklama (Türkçe)", widget: string, required: false }
+              - { name: caption_en, label: "Açıklama (İngilizce)", widget: string, required: false }
+
+  # ---------------- YAVRULAR ----------------
+  - name: yavrular
+    label: "🐾 Yavrular"
+    files:
+      - name: dogs
+        label: "Sekiz Yavru"
+        file: content/dogs.json
+        fields:
+          - name: items
+            label: "Yavrular"
+            label_singular: "Yavru"
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: "Adı", widget: string }
+              - { name: image, label: "Fotoğrafı", widget: image, required: false }
+              - { name: text_tr, label: "Kısa anlatım (Türkçe)", widget: text, required: false, hint: "Boş kalırsa 'Misha'nın yavrusu · Chowsky' yazar." }
+              - { name: text_en, label: "Kısa anlatım (İngilizce)", widget: text, required: false }
+
+  # ---------------- SİTE METİNLERİ ----------------
+  - name: ayarlar
+    label: "✍️ Site Metinleri ve İletişim"
+    files:
+      - name: site
+        label: "Site Metinleri"
+        file: content/site.json
+        fields:
+          - name: contact
+            label: "İletişim Bilgileri"
+            widget: object
+            fields:
+              - { name: instagram, label: "Instagram kullanıcı adı (eser soruları buraya mesaj olarak gider)", widget: string, required: false }
+              - { name: whatsapp, label: "WhatsApp numarası (örn. 905517071905)", widget: string, required: false }
+              - { name: email, label: "E-posta", widget: string, required: false }
+              - { name: text_tr, label: "İletişim metni (Türkçe)", widget: text }
+              - { name: text_en, label: "İletişim metni (İngilizce)", widget: text }
+              - { name: location_tr, label: "Konum (Türkçe)", widget: string }
+              - { name: location_en, label: "Konum (İngilizce)", widget: string }
+          - name: hero
+            label: "Açılış Bölümü"
+            widget: object
+            collapsed: true
+            fields:
+              - { name: image, label: "Açılış fotoğrafı", widget: image }
+              - { name: eyebrow_tr, label: "Üst yazı (Türkçe)", widget: string }
+              - { name: eyebrow_en, label: "Üst yazı (İngilizce)", widget: string }
+              - { name: quote_tr, label: "Alıntı (Türkçe)", widget: string }
+              - { name: quote_en, label: "Alıntı (İngilizce)", widget: string }
+              - { name: quote_author, label: "Alıntının sahibi", widget: string }
+          - name: manifesto
+            label: "Manifesto"
+            widget: object
+            collapsed: true
+            fields:
+              - { name: title_tr, label: "Başlık (Türkçe)", widget: string }
+              - { name: title_en, label: "Başlık (İngilizce)", widget: string }
+              - { name: story_tr, label: "Hikâye (Türkçe) · paragraflar arasında boş satır, **kalın** için iki yıldız", widget: text }
+              - { name: story_en, label: "Hikâye (İngilizce)", widget: text }
+              - name: principles
+                label: "İlkeler"
+                label_singular: "İlke"
+                widget: list
+                summary: "{{fields.title_tr}}"
+                fields:
+                  - { name: title_tr, label: "Başlık (TR)", widget: string }
+                  - { name: title_en, label: "Başlık (EN)", widget: string }
+                  - { name: text_tr, label: "Metin (TR)", widget: text }
+                  - { name: text_en, label: "Metin (EN)", widget: text }
+              - { name: soon_tag_tr, label: "Yakında köşesi · etiket (TR)", widget: string, required: false }
+              - { name: soon_tag_en, label: "Yakında köşesi · etiket (EN)", widget: string, required: false }
+              - { name: soon_title_tr, label: "Yakında köşesi · başlık (TR) · boş bırakırsan gizlenir", widget: string, required: false }
+              - { name: soon_title_en, label: "Yakında köşesi · başlık (EN)", widget: string, required: false }
+              - { name: soon_text_tr, label: "Yakında köşesi · metin (TR)", widget: text, required: false }
+              - { name: soon_text_en, label: "Yakında köşesi · metin (EN)", widget: text, required: false }
+              - { name: signature_tr, label: "İmza (TR)", widget: string }
+              - { name: signature_en, label: "İmza (EN)", widget: string }
+          - name: pack
+            label: "Yavrular Bölümü Metni"
+            widget: object
+            collapsed: true
+            fields:
+              - { name: intro_tr, label: "Giriş (TR)", widget: text }
+              - { name: intro_en, label: "Giriş (EN)", widget: text }
+              - { name: misha_tr, label: "Misha (TR)", widget: text }
+              - { name: misha_en, label: "Misha (EN)", widget: text }
+              - { name: now_tr, label: "Bugün (TR)", widget: text }
+              - { name: now_en, label: "Bugün (EN)", widget: text }
+              - { name: cover, label: "Büyük fotoğraf", widget: image }
+              - { name: names_image, label: "İsimli aile fotoğrafı", widget: image }
+              - { name: strip, label: "Alt şerit fotoğrafları", widget: list, field: { name: src, label: "Fotoğraf", widget: image } }
+          - name: works_intro
+            label: "Eserler Bölümü Metni"
+            widget: object
+            collapsed: true
+            fields:
+              - { name: text_tr, label: "Giriş (TR)", widget: text }
+              - { name: text_en, label: "Giriş (EN)", widget: text }
+              - { name: support_tr, label: "Destek notu (TR)", widget: text }
+              - { name: support_en, label: "Destek notu (EN)", widget: text }
+          - name: timeline
+            label: "Yol (Zaman Çizelgesi)"
+            label_singular: "Durak"
+            widget: list
+            collapsed: true
+            summary: "{{fields.title_tr}}"
+            fields:
+              - { name: title_tr, label: "Başlık (TR)", widget: string }
+              - { name: title_en, label: "Başlık (EN)", widget: string }
+              - { name: text_tr, label: "Metin (TR)", widget: text }
+              - { name: text_en, label: "Metin (EN)", widget: text }
+          - name: projects
+            label: "Üretim / Projeler"
+            label_singular: "Proje"
+            widget: list
+            collapsed: true
+            summary: "{{fields.title_tr}}"
+            fields:
+              - { name: title_tr, label: "Başlık (TR)", widget: string }
+              - { name: title_en, label: "Başlık (EN)", widget: string }
+              - { name: text_tr, label: "Metin (TR)", widget: text }
+              - { name: text_en, label: "Metin (EN)", widget: text }

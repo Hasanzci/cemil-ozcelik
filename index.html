@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cemil Özçelik · Sanatçı, Öğretmen, Sekiz Yavrunun Babası</title>
+<meta name="description" content="Cemil Özçelik: sanatçı, görsel sanatlar eğitmeni ve sekiz yavrunun babası. Manifestosu, yavruları ve satılık eserleri.">
+<meta property="og:title" content="Cemil Özçelik · Yavrularına Dönen Adam">
+<meta property="og:description" content="Bağış değil, eser. Cemil'in eserlerini edinerek yavrularına kavuşma yolculuğuna ortak olun.">
+<meta property="og:image" content="images/hayat/ates-basinda.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b5532f'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='30' text-anchor='middle' fill='%23f4ede3'%3EC%C3%96%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <a class="brand" href="#top">Cemil Özçelik</a>
+  <nav class="nav" id="nav">
+    <a href="#manifesto" data-i18n="nav_manifesto">Manifesto</a>
+    <a href="#yavrular" data-i18n="nav_pack">Yavrular</a>
+    <a href="#eserler" data-i18n="nav_works">Eserler</a>
+    <a href="#yol" data-i18n="nav_life">Yol</a>
+    <a href="#galeri" data-i18n="nav_gallery">Galeri</a>
+    <a href="#iletisim" data-i18n="nav_contact">İletişim</a>
+  </nav>
+  <div class="lang">
+    <button data-lang="tr" class="active">TR</button><span>/</span><button data-lang="en">EN</button>
+  </div>
+  <button class="burger" id="burger" aria-label="Menü"><span></span><span></span></button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow" data-f="hero.eyebrow"></p>
+      <h1 class="hero-name">Cemil<br><em>Özçelik</em></h1>
+      <blockquote class="hero-quote">
+        <p data-f="hero.quote"></p>
+        <cite data-f="hero.quote_author" data-plain></cite>
+      </blockquote>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#manifesto" data-i18n="cta_story">Hikâyeyi oku</a>
+        <a class="btn btn-line" href="#eserler" data-i18n="cta_works">Eserleri gör</a>
+      </div>
+    </div>
+    <figure class="hero-img"><img id="heroImg" alt="Cemil Özçelik ve yavrusu" fetchpriority="high"></figure>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto" id="manifesto">
+    <div class="wrap narrow">
+      <p class="section-tag">Manifesto</p>
+      <h2 class="display" data-f="manifesto.title"></h2>
+      <div class="story" id="story"></div>
+      <aside class="soon" id="soon"></aside>
+    </div>
+    <div class="wrap">
+      <ol class="principles" id="principles"></ol>
+      <p class="signature" data-f="manifesto.signature"></p>
+    </div>
+  </section>
+
+  <!-- PACK -->
+  <section class="pack" id="yavrular">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="section-tag" data-i18n="tag_pack">Sekiz Yavru</p>
+          <h2 class="display" data-i18n="h_pack">Bir adamın bütün dünyası</h2>
+          <p class="lead" data-f="pack.intro"></p>
+          <p data-f="pack.misha"></p>
+          <p class="now" data-f="pack.now"></p>
+        </div>
+        <figure class="framed tilt"><img id="packCover" alt=""></figure>
+      </div>
+      <ul class="dogs" id="dogs"></ul>
+      <div class="strip" id="strip"></div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="works" id="eserler">
+    <div class="wrap">
+      <p class="section-tag" data-i18n="tag_works">Eserler</p>
+      <h2 class="display" data-i18n="h_works">Fırtınanın altında dimdik</h2>
+      <p class="lead" data-f="works_intro.text"></p>
+      <div class="support"><span class="support-mark">♥</span><p data-f="works_intro.support"></p></div>
+      <div class="works-grid" id="works"></div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="life" id="yol">
+    <div class="wrap">
+      <p class="section-tag" data-i18n="tag_life">Yol</p>
+      <h2 class="display" data-i18n="h_life">Adıyaman'dan bugüne</h2>
+      <div class="life-grid">
+        <ol class="timeline" id="timeline"></ol>
+        <figure class="framed portrait"><img src="images/hayat/portre.jpg" alt="Cemil Özçelik portre" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+    <div class="wrap">
+      <p class="section-tag" data-i18n="tag_projects">Üretim</p>
+      <h2 class="display" data-i18n="h_projects">Sanatçı, eğitmen, yazar</h2>
+      <div class="project-grid" id="projects"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="galeri">
+    <div class="wrap">
+      <p class="section-tag" data-i18n="tag_gallery">Galeri</p>
+      <h2 class="display" data-i18n="h_gallery">Anlar</h2>
+      <div class="filters" id="filters"></div>
+      <div class="masonry" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="iletisim">
+    <div class="wrap narrow center">
+      <p class="section-tag" data-i18n="tag_contact">İletişim</p>
+      <h2 class="display" data-i18n="h_contact">Bir eser, bir kavuşma</h2>
+      <p class="lead" data-f="contact.text"></p>
+      <div class="contact-links" id="contactLinks"></div>
+      <p class="loc" data-f="contact.location"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Cemil Özçelik · <span data-i18n="footer">Tüm eserler ve fotoğraflar sanatçıya aittir.</span></p>
+  <p class="paws">Siba · Saga · Kiba · Kira · Shira · Kusha · Chiya · Mushi</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" aria-label="Kapat">×</button>
+  <button class="lb-prev" aria-label="Önceki">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-next" aria-label="Sonraki">›</button>
+</div>
+
+<script src="content/yedek-icerik.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

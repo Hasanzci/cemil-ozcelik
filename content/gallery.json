@@ -1,0 +1,130 @@
+{
+  "items": [
+    {
+      "image": "images/hayat/portre.jpg",
+      "category": "hayat",
+      "caption_tr": "Cemil Özçelik",
+      "caption_en": "Cemil Özçelik"
+    },
+    {
+      "image": "images/hayat/beyaz-dost-1.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/hayat/sarilma-1.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/yavrular/uluma-1.jpg",
+      "category": "yavrular",
+      "caption_tr": "Hep bir ağızdan",
+      "caption_en": "All together now"
+    },
+    {
+      "image": "images/hayat/atolye.jpg",
+      "category": "atolye",
+      "caption_tr": "Atölye masası",
+      "caption_en": "The drawing table"
+    },
+    {
+      "image": "images/yavrular/koltukta-2.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/yavrular/ikizce-avlu.jpg",
+      "category": "yavrular",
+      "caption_tr": "İkizce'deki yuva",
+      "caption_en": "The home in İkizce"
+    },
+    {
+      "image": "images/hayat/nehir-kiyisi.jpg",
+      "category": "hayat",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/yavrular/yavrular-merdiven-2.jpg",
+      "category": "yavrular",
+      "caption_tr": "Misha'nın yavruları",
+      "caption_en": "Misha's puppies"
+    },
+    {
+      "image": "images/hayat/pencere-godot.jpg",
+      "category": "hayat",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/hayat/sergi-1.jpg",
+      "category": "sergi",
+      "caption_tr": "Sergiden",
+      "caption_en": "At the exhibition"
+    },
+    {
+      "image": "images/yavrular/koltukta-4.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/hayat/kediler.jpg",
+      "category": "hayat",
+      "caption_tr": "Sokak dostlarıyla",
+      "caption_en": "With street friends"
+    },
+    {
+      "image": "images/hayat/beyaz-dost-3.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/yavrular/uluma-3.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/hayat/ayakta.jpg",
+      "category": "hayat",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/hayat/sarilma-2.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/hayat/sergi-2.jpg",
+      "category": "sergi",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/yavrular/ikizce-yuva.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/hayat/beyaz-dost-2.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    },
+    {
+      "image": "images/yavrular/uluma-2.jpg",
+      "category": "yavrular",
+      "caption_tr": "",
+      "caption_en": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "name": "Siba",
+      "image": "",
+      "text_tr": "",
+      "text_en": ""
+    },
+    {
+      "name": "Saga",
+      "image": "images/yavrular/koltukta-3.jpg",
+      "text_tr": "",
+      "text_en": ""
+    },
+    {
+      "name": "Kiba",
+      "image": "",
+      "text_tr": "",
+      "text_en": ""
+    },
+    {
+      "name": "Kira",
+      "image": "",
+      "text_tr": "",
+      "text_en": ""
+    },
+    {
+      "name": "Shira",
+      "image": "",
+      "text_tr": "",
+      "text_en": ""
+    },
+    {
+      "name": "Kusha",
+      "image": "",
+      "text_tr": "",
+      "text_en": ""
+    },
+    {
+      "name": "Chiya",
+      "image": "",
+      "text_tr": "",
+      "text_en": ""
+    },
+    {
+      "name": "Mushi",
+      "image": "",
+      "text_tr": "",
+      "text_en": ""
+    }
+  ]
+}
