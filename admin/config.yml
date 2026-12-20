@@ -2,7 +2,7 @@
 # Giriş: cemilozcelik.com/admin → "Sign In with Token" → GitHub token yapıştır.
 backend:
   name: github
-  repo: Hasanzci/cemilozcelik   # GitHub'da depo adı farklıysa burayı değiştir
+  repo: Hasanzci/cemil-ozcelik   # GitHub'da depo adı farklıysa burayı değiştir
   branch: main
   commit_messages:
     update: "Güncellendi: {{collection}}"
