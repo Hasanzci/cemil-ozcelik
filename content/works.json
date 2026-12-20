@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "image": "/images/uploads/FB_IMG_1789637725058.webp",
+      "title_tr": "Contemporary",
+      "title_en": "Contemporary",
+      "technique_tr": "Karma medya (lazer baskı transferi, ecoline, markör)",
+      "technique_en": "Mixed media (laser print transfer, ecoline, marker)",
+      "size": "120x80 cm",
+      "year": "2023",
+      "status": "satildi",
+      "note_tr": "",
+      "note_en": ""
+    },
+    {
       "image": "images/eserler/eser-01.jpg",
       "title_tr": "Adsız · 01",
       "title_en": "Untitled · 01",
