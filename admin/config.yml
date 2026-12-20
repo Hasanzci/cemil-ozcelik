@@ -8,8 +8,8 @@ backend:
     update: "Güncellendi: {{collection}}"
     uploadMedia: "Fotoğraf yüklendi: {{path}}"
 
-site_url: https://cemilozcelik.com
-display_url: https://cemilozcelik.com
+site_url: https://hasanzci.github.io/cemil-ozcelik
+display_url: https://hasanzci.github.io/cemil-ozcelik
 media_folder: images/uploads
 public_folder: images/uploads
 
